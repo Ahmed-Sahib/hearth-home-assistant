@@ -1,0 +1,13 @@
+{
+  "name": "hearth-home-assistant",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A camera-powered home assistant using a local vision model.",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node server.mjs",
+    "test": "node --test tests/*.test.mjs"
+  },
+  "engines": { "node": ">=20" }
+}
